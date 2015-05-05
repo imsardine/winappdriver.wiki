@@ -1,8 +1,8 @@
 ##Install WinAppDriver:
 
- 1. Download the installer and execute it.
+ 1. [Download](https://github.com/imsardine/winappdriver/releases/download/v0.1/WinAppDriverInstaller.msi) the installer and execute it.
 
- 2. The installer creates a shortcut named 'WinAppDriver'. Use the shortcut to launch WinAppDriver server, which listens on port 4444 on all addresses.
+ 2. The installer creates a shortcut named _WinAppDriver_. Use the shortcut to launch _WinAppDriver server_, which listens on port 4444 on all addresses.
 
 ##Not to target a specific app: (whole desktop)
 
