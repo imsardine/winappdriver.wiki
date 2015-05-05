@@ -1,6 +1,3 @@
-Getting Started
-===============
-
 ##Install WinAppDriver:
 
  1. Download the installer and execute it.
