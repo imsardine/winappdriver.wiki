@@ -33,9 +33,9 @@ The table below list all commands defined in [JSON/WebDriver Wire Protocol](http
 | `POST /session/:sessionId/window` | Yes |
 | `DELETE /session/:sessionId/window` | Yes |
 | `POST /session/:sessionId/window/:windowHandle/size` | Yes (TODO) |
-| `GET /session/:sessionId/window/:windowHandle/size` | Yes (TODO) |
+| `GET /session/:sessionId/window/:windowHandle/size` | Yes |
 | `POST /session/:sessionId/window/:windowHandle/position` | Yes (TODO) |
-| `GET /session/:sessionId/window/:windowHandle/position` | Yes (TODO) |
+| `GET /session/:sessionId/window/:windowHandle/position` | Yes |
 | `POST /session/:sessionId/window/:windowHandle/maximize` | Yes (TODO) |
 | `GET /session/:sessionId/cookie` | N/A |
 | `POST /session/:sessionId/cookie` | N/A |
@@ -46,7 +46,7 @@ The table below list all commands defined in [JSON/WebDriver Wire Protocol](http
 | `POST /session/:sessionId/element` | Yes (Partial) |
 | `POST /session/:sessionId/elements` | Yes (Partial) |
 | `POST /session/:sessionId/element/active` | Yes (TODO) |
-| `GET /session/:sessionId/element/:id` | No? |
+| `GET /session/:sessionId/element/:id` | No? (undefined) |
 | `POST /session/:sessionId/element/:id/element` | Yes (Partial) |
 | `POST /session/:sessionId/element/:id/elements` | Yes (Partial) |
 | `POST /session/:sessionId/element/:id/click` | Yes |
@@ -54,16 +54,16 @@ The table below list all commands defined in [JSON/WebDriver Wire Protocol](http
 | `GET /session/:sessionId/element/:id/text` | Yes |
 | `POST /session/:sessionId/element/:id/value` | Yes |
 | `POST /session/:sessionId/keys` | Yes |
-| `GET /session/:sessionId/element/:id/name` | Yes (TODO) |
-| `POST /session/:sessionId/element/:id/clear` | Yes (TODO) |
-| `GET /session/:sessionId/element/:id/selected` | Yes (TODO) |
-| `GET /session/:sessionId/element/:id/enabled` | Yes (TODO) |
-| `GET /session/:sessionId/element/:id/attribute/:name` | Yes (TODO) |
+| `GET /session/:sessionId/element/:id/name` | Yes |
+| `POST /session/:sessionId/element/:id/clear` | Yes |
+| `GET /session/:sessionId/element/:id/selected` | Yes |
+| `GET /session/:sessionId/element/:id/enabled` | Yes |
+| `GET /session/:sessionId/element/:id/attribute/:name` | Yes |
 | `GET /session/:sessionId/element/:id/equals/:other` | No? |
-| `GET /session/:sessionId/element/:id/displayed` | Yes (TODO) |
-| `GET /session/:sessionId/element/:id/location` | Yes (TODO) |
-| `GET /session/:sessionId/element/:id/location_in_view` | Yes (TODO) |
-| `GET /session/:sessionId/element/:id/size` | Yes (TODO) |
+| `GET /session/:sessionId/element/:id/displayed` | Yes |
+| `GET /session/:sessionId/element/:id/location` | Yes |
+| `GET /session/:sessionId/element/:id/location_in_view` | Yes |
+| `GET /session/:sessionId/element/:id/size` | Yes |
 | `GET /session/:sessionId/element/:id/css/:propertyName` | N/A |
 | `GET /session/:sessionId/orientation` | Yes? |
 | `POST /session/:sessionId/orientation` | Yes? |
@@ -71,11 +71,11 @@ The table below list all commands defined in [JSON/WebDriver Wire Protocol](http
 | `POST /session/:sessionId/alert_text` | N/A |
 | `POST /session/:sessionId/accept_alert` | N/A |
 | `POST /session/:sessionId/dismiss_alert` | N/A |
-| `POST /session/:sessionId/moveto` | Yes (TODO) |
-| `POST /session/:sessionId/click` | Yes (TODO) |
-| `POST /session/:sessionId/buttondown` | Yes (TODO) |
-| `POST /session/:sessionId/buttonup` | Yes (TODO) |
-| `POST /session/:sessionId/doubleclick` | Yes (TODO) |
+| `POST /session/:sessionId/moveto` | Yes |
+| `POST /session/:sessionId/click` | Yes |
+| `POST /session/:sessionId/buttondown` | Yes |
+| `POST /session/:sessionId/buttonup` | Yes |
+| `POST /session/:sessionId/doubleclick` | Yes |
 | `POST /session/:sessionId/touch/click` | Yes (TODO) |
 | `POST /session/:sessionId/touch/down` | Yes (TODO) |
 | `POST /session/:sessionId/touch/up` | Yes (TODO) |
