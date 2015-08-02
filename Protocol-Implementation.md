@@ -12,7 +12,7 @@ The table below list all commands defined in [JSON/WebDriver Wire Protocol](http
 | `DELETE /session/:sessionId` | Yes |
 | `POST /session/:sessionId/timeouts` | No |
 | `POST /session/:sessionId/timeouts/async_script` | N/A |
-| `POST /session/:sessionId/timeouts/implicit_wait` | Yes (TODO) |
+| `POST /session/:sessionId/timeouts/implicit_wait` | Yes |
 | `GET /session/:sessionId/window_handle` | Yes |
 | `GET /session/:sessionId/window_handles` | Yes |
 | `GET /session/:sessionId/url` | N/A |
@@ -59,7 +59,7 @@ The table below list all commands defined in [JSON/WebDriver Wire Protocol](http
 | `GET /session/:sessionId/element/:id/selected` | Yes |
 | `GET /session/:sessionId/element/:id/enabled` | Yes |
 | `GET /session/:sessionId/element/:id/attribute/:name` | Yes |
-| `GET /session/:sessionId/element/:id/equals/:other` | No? |
+| `GET /session/:sessionId/element/:id/equals/:other` | Yes |
 | `GET /session/:sessionId/element/:id/displayed` | Yes |
 | `GET /session/:sessionId/element/:id/location` | Yes |
 | `GET /session/:sessionId/element/:id/location_in_view` | Yes |
