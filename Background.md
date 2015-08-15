@@ -1,4 +1,4 @@
-As a test developer, and because of multi-platform release strategy, chances are that you have to implement automated tests against Windows applications, in addition to Andoid, iOS, web and even OS X applications.
+As a test developer, and because of multi-platform release strategy, chances are that you have to implement automated tests against Windows applications, in addition to Android, iOS, web and even OS X applications.
 
 Here, _Windows applications_ generally refers to applications based on various UI frameworks, including Win32, DirectUI, WinForms (Windows Forms), Silverlight, WPF (Windows Presentation Foundation) and XAML (Extensible Application Markup Language), etc. XAML can also be used in Windows Store apps and Windows Phone apps.
 
@@ -28,7 +28,7 @@ As you can see, you have to locate UI elements with a certain condition first. B
 
 The problem with the API is that it is relatively verbose and the API alone is not able to inject native input events. For example, `ValuePattern.SetValue()` does not trigger keyboard events, and `InvokePattern.Invoke()` does not move the mouse pointer and trigger a mouse click event. To simulate user interactions, we have to trigger native input events programmatically.
 
-To make UIA work properly with the application under test (AUT), some security restrictions need to be taken into account as well. Because of the integrity levels (IL) introduced in Windows Vista, and the AppContainer sandbox introduced in Windows 8 and primarily used for store apps, UIA clients must start with UIAccess privilege to bypass User Interface Privilege Isolation (UIPI) to gain access to protected UI or communite with higher IL processes.
+To make UIA work properly with the application under test (AUT), some security restrictions need to be taken into account as well. Because of the integrity levels (IL) introduced in Windows Vista, and the AppContainer sandbox introduced in Windows 8 and primarily used for store apps, UIA clients must start with UIAccess privilege to bypass User Interface Privilege Isolation (UIPI) to gain access to protected UI or communicate with higher IL processes.
 
 To be granted the UIAccess privilege, an UIA client needs to:
 
@@ -44,11 +44,16 @@ Refer to the following documents for more details:
 
 Here is the architecture of WinAppDriver.
 
-![Architecture](images/architecture.png)
+![Architecture](images/architecture2.png)
 
-Inspired by the design of [Appium](https://github.com/appium/appium), what we want to do is encapsulate verbosity, security considerations and tricks, and expose an well-known WebDriver API to test developers. Because there is no existing open-source tools like this, we started the development of WinAppDriver.
+Inspired by the design of [Appium](https://github.com/appium/appium), what we want to do is encapsulate verbosity, security considerations and tricks, and expose a well-known [[WebDriver API]](http://www.w3.org/TR/webdriver/) to test developers. Because there is no existing open-source tools like this, we [[started the development of WinAppDriver]](https://github.com/imsardine/winappdriver/commit/62341aff65c6c4a59e899bbe04687c44faaf5278) in Dec, 2014.
 
-WinAppDriver is a WebDriver implementation for Windows applications. Currently it supports [[desktop applications|Desktop-Applications]] and [[Windows Store apps|Store-Apps]]. Support of [[CEF-based desktop applications|CEF-Based-Applications]] and [[Windows Phone apps|Phone-Apps]] is also planned.
+In the beginning, it supports only [[store apps|Store-Apps]], and then the support for [[traditional desktop application|Desktop-Applications]] is added later.
+
+ * [Windows Store Apps Test Automation](http://www.slideshare.net/jeremykao92/winappdriver-windows-store-apps-test-automation) (Dec 11, 2014)
+ * [WinAppDriver Development](http://www.slideshare.net/jeremykao92/winappdriver-development) (Dec 17, 2014)
+
+As the name suggests, it aims for being a single tool for test automation of all kinds of Windows applications, therefore the support for [[CEF-based desktop applications|CEF-Based-Applications]] and [[Windows Phone apps|Phone-Apps]] are planned as well.
 
 Here is the design philosophy of WinAppDriver:
 
@@ -56,7 +61,7 @@ Here is the design philosophy of WinAppDriver:
  * Application under test (AUT) and test code do not have to run on the same machine.
  * Test developers have freedom of choice in their programming languages and testing frameworks.
  * Inject native input events to simulate user interactions whenever it is possible.
- * Follow de facto standards and be compatible with [Selenium](http://www.seleniumhq.org/download/#client-drivers) and [Appium](http://appium.io/slate/en/master/?python#appium-client-libraries) client libraries (or language bindings).
+ * Follow de facto standards and be compatible with [Selenium](http://www.seleniumhq.org/download/#client-drivers) and [Appium](http://appium.io/slate/en/master/#appium-client-libraries) client libraries (or language bindings).
 
 With WinAppDriver, the previous snippet can be rewritten in Python and using WebDriver API.
 
@@ -79,11 +84,10 @@ Obviously, the test code becomes more succinct and easy to read. If you are alre
 
 Here is the screen recording:
 
-![Twitter Signin](images/twitter_signin.gif)
+![Twitter Sign-in](images/twitter_signin.gif)
 
 You may notice that UI elements that match a certain condition are temporarily highlighted. This is a feature of WinAppDriver to help [[visualize the search result|Overlay]]. WinAppDriver also trys vary hard to simulate user interactions. For the text input, WinAppDriver sends a sequence of keyboard events, and therefore the cursor moves accordingly while typing. For the mouse click, WinAppDriver moves the pointer to that point and then sends a click event.
 
-Most [[commands defined in JSON wire protocol|Protocol-Implemetation]] that are relevant to desktop applications or store apps have been implemented. Hope that this tool will make our life more easier if we are asked to implement automated test against Windows applications.
+Most [[commands defined in JSON wire protocol|Protocol-Implementation]] that are relevant to desktop applications or store apps have been implemented. Hope that this tool will make our life more easier if we are asked to implement automated test against Windows applications.
 
 Give it a try. To get started, follow the instructions described in [[Getting Started|Getting-Started]], install WinAppDriver and try it out.
-
