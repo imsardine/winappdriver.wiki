@@ -46,7 +46,7 @@ Here is the architecture of WinAppDriver.
 
 ![Architecture](images/architecture2.png)
 
-Inspired by the design of [Appium](https://github.com/appium/appium), what we want to do is encapsulate verbosity, security considerations and tricks, and expose a well-known [[WebDriver API]](http://www.w3.org/TR/webdriver/) to test developers. Because there is no existing open-source tools like this, we [[started the development of WinAppDriver]](https://github.com/imsardine/winappdriver/commit/62341aff65c6c4a59e899bbe04687c44faaf5278) in Dec, 2014.
+Inspired by the design of [Appium](https://github.com/appium/appium), what we want to do is encapsulate verbosity, security considerations and tricks, and expose a well-known [WebDriver API](http://www.w3.org/TR/webdriver/) to test developers. Because there is no existing open-source tools like this, we [started the development of WinAppDriver](https://github.com/imsardine/winappdriver/commit/62341aff65c6c4a59e899bbe04687c44faaf5278) in Dec, 2014.
 
 In the beginning, it supports only [[store apps|Store-Apps]], and then the support for [[traditional desktop application|Desktop-Applications]] is added later.
 
