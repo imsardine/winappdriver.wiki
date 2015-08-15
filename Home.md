@@ -2,7 +2,7 @@ WinAppDriver is a GUI test automation library for use with Windows applications,
 
 In the beginning, it supports only [[store apps|Store-Apps]], and then the support for [[traditional desktop application|Desktop-Applications]] is added. As the name suggests, it aims for being a single tool for test automation of all kinds of Windows applications, therefore the support for [[CEF-based desktop applications|CEF-Based-Applications]] and [[Windows Phone apps|Phone-Apps]] are planned as well.
 
-Give it a try! To get started, follow the instructions described in [[Getting Started|Getting-Started]], install WinAppDriver, and your [feedback](https://github.com/imsardine/winappdriver/issues) is highly appreciated.
+To get started, follow the instructions described in [[Getting Started|Getting-Started]], install WinAppDriver, and try it out. Your [feedback](https://github.com/imsardine/winappdriver/issues) is highly appreciated.
 
 Hope that this tool will make our life more easier if you are asked to implement automated test against Windows applications.
 
