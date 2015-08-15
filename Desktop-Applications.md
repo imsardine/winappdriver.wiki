@@ -1,3 +1,5 @@
+# Desktop Applications
+
 (Python)
 ```python
 from selenium.webdriver import Remote, DesiredCapabilities
@@ -5,7 +7,7 @@ from selenium.webdriver import Remote, DesiredCapabilities
 desired_caps = {
     #'platformName': 'Windows',
     'appID': 'your-product-name',
-    'app': 'http://your-ci-server/path/to/your/installer.exe',
+    'app': 'http://your-build-server/path/to/your/installer.exe',
     'checkInstalledCommand': r'C:\path\to\your\check-installed.bat',
     'openCommand': r'C:\path\to\your\open-app.bat',
     'closeCommand': r'C:\path\to\your\close-app-if-needed.bat',
@@ -17,3 +19,8 @@ desired_caps = {
 
 driver = Remote('http://your-winappdriver-server:4444/wd/hub', desired_caps)
 ```
+<a name="custom-actions" />
+## Custom Actions
+
+TBD
+
